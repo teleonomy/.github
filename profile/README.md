@@ -22,3 +22,4 @@ Set up teleonomy: https://teleonomy.com/agents.md
 
 - [teleonomy-cli](https://github.com/teleonomy/teleonomy-cli): releases of the command line, and where to report a problem
 - [homebrew-tap](https://github.com/teleonomy/homebrew-tap): the command line through Homebrew
+- [teleonomy-examples](https://github.com/teleonomy/teleonomy-examples): working examples, starting with Claude Code on a machine that stays on
